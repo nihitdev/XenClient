@@ -32,10 +32,6 @@ chmod +x "${LAUNCHER_DIR}/bin/${LAUNCHER_NAME}"
 
 ARGS=("${LAUNCHER_DIR}/${LAUNCHER_NAME}" "${LAUNCHER_DIR}/bin/${LAUNCHER_NAME}")
 
-if [ -f portable.txt ]; then
-    ARGS+=("-d" "${LAUNCHER_DIR}")
-fi
-
 ARGS+=("$@")
 
 # Run the launcher

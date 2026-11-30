@@ -118,16 +118,20 @@ MSAStep::MSAStep(AccountData* data, bool silent) : AuthStep(data), m_silent(sile
 
     {
         auto replyHandler = new LoggingOAuthHttpServerReplyHandler(this);
-        replyHandler->setCallbackText(QString(R"XXX(
-    <noscript>
-      <meta http-equiv="Refresh" content="0; URL=%1" />
-    </noscript>
-    Login Successful, redirecting...
-    <script>
-      window.location.replace("%1");
-    </script>
-    )XXX")
-                                          .arg(BuildConfig.LOGIN_CALLBACK_URL));
+        if (BuildConfig.LOGIN_CALLBACK_URL.isEmpty()) {
+            replyHandler->setCallbackText(tr("XenClient sign-in complete. You can close this tab."));
+        } else {
+            replyHandler->setCallbackText(QString(R"XXX(
+        <noscript>
+          <meta http-equiv="Refresh" content="0; URL=%1" />
+        </noscript>
+        Login Successful, redirecting...
+        <script>
+          window.location.replace("%1");
+        </script>
+        )XXX")
+                                              .arg(BuildConfig.LOGIN_CALLBACK_URL));
+        }
         m_oauth2.setReplyHandler(replyHandler);
     } else {
         m_oauth2.setReplyHandler(new CustomOAuthOobReplyHandler(this));

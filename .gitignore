@@ -62,3 +62,8 @@ flatbuild
 
 # Snap
 *.snap
+
+# Arch Linux packages
+/pkg/
+/src/
+/xenclient-*.pkg.tar.*

@@ -1,7 +1,5 @@
-# Prism Launcher Program Info
+# XenClient program information
 
-This is Prism Launcher's program info which contains information about:
-
-- Application name and logo (and branding in general)
-- Various URLs and API endpoints
-- Desktop file
+This directory defines XenClient's platform identity, desktop integration, and
+distribution assets. The XenClient SVG is the source for the bundled icons.
+Historical Prism artwork is retained with its upstream attribution and license.

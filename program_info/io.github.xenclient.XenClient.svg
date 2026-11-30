@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>XenClient</title>
+  <rect x="12" y="12" width="232" height="232" rx="48" fill="#131018"/>
+  <rect x="16" y="16" width="224" height="224" rx="44" fill="none" stroke="#392750" stroke-width="4"/>
+  <path fill="#b990ff" d="M53 64h44l106 128h-44z"/>
+  <path fill="#8650ed" d="M159 64h44l-51 62-22-27zM104 130l22 27-29 35H53z"/>
+</svg>

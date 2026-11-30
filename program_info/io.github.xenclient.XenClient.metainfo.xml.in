@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>@Launcher_AppID@</id>
+  <name>@Launcher_DisplayName@</name>
+  <summary>Manage and play Minecraft instances</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <developer id="io.github.xenclient">
+    <name>XenClient contributors</name>
+  </developer>
+  <description>
+    <p>XenClient is an unofficial fork of Prism Launcher for Minecraft. Create separate game instances, install mods and modpacks, manage Microsoft accounts, and select Java runtimes.</p>
+  </description>
+  <launchable type="desktop-id">@Launcher_AppID@.desktop</launchable>
+  <url type="help">https://prismlauncher.org/wiki/</url>
+  <content_rating type="oars-1.1"/>
+</component>

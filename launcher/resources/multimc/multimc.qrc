@@ -7,7 +7,7 @@
         <file>scalable/reddit-alien.svg</file>
 
         <!-- launcher settings page -->
-        <file>scalable/launcher.svg</file>
+        <file alias="scalable/launcher.svg">../../../program_info/io.github.xenclient.XenClient.svg</file>
 
         <!-- technic logo icon -->
         <file>scalable/technic.svg</file>

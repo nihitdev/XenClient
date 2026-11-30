@@ -50,20 +50,21 @@ QString DarkTheme::name()
 QPalette DarkTheme::colorScheme()
 {
     QPalette darkPalette;
-    darkPalette.setColor(QPalette::Window, QColor(49, 49, 49));
+    darkPalette.setColor(QPalette::Window, QColor(22, 19, 28));
     darkPalette.setColor(QPalette::WindowText, Qt::white);
-    darkPalette.setColor(QPalette::Base, QColor(34, 34, 34));
-    darkPalette.setColor(QPalette::AlternateBase, QColor(42, 42, 42));
-    darkPalette.setColor(QPalette::ToolTipBase, QColor(42, 130, 218));
+    darkPalette.setColor(QPalette::Base, QColor(13, 11, 17));
+    darkPalette.setColor(QPalette::AlternateBase, QColor(29, 24, 38));
+    darkPalette.setColor(QPalette::ToolTipBase, QColor(73, 46, 111));
     darkPalette.setColor(QPalette::ToolTipText, Qt::white);
     darkPalette.setColor(QPalette::Text, Qt::white);
-    darkPalette.setColor(QPalette::Button, QColor(48, 48, 48));
+    darkPalette.setColor(QPalette::Button, QColor(36, 29, 48));
     darkPalette.setColor(QPalette::ButtonText, Qt::white);
     darkPalette.setColor(QPalette::BrightText, Qt::red);
-    darkPalette.setColor(QPalette::Link, QColor(47, 163, 198));
-    darkPalette.setColor(QPalette::Highlight, QColor(150, 219, 89));
+    darkPalette.setColor(QPalette::Link, QColor(194, 155, 255));
+    darkPalette.setColor(QPalette::Highlight, QColor(185, 144, 255));
+    darkPalette.setColor(QPalette::Accent, darkPalette.color(QPalette::Highlight));
     darkPalette.setColor(QPalette::HighlightedText, Qt::black);
-    darkPalette.setColor(QPalette::PlaceholderText, Qt::darkGray);
+    darkPalette.setColor(QPalette::PlaceholderText, QColor(159, 147, 175));
     return fadeInactive(darkPalette, fadeAmount(), fadeColor());
 }
 
@@ -74,7 +75,7 @@ double DarkTheme::fadeAmount()
 
 QColor DarkTheme::fadeColor()
 {
-    return QColor(49, 49, 49);
+    return QColor(22, 19, 28);
 }
 
 bool DarkTheme::hasStyleSheet()

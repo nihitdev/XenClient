@@ -1,4 +1,1 @@
-This file enables the portable mode for the launcher.
-
-If this file is present in the root directory of the launcher, it will store all data here. Otherwise it will store your data in your appdata directory.
-You can safely delete this file, if you don't want the launcher to store your data here.
+This marker enables portable mode. XenClient stores its data in XenClientData beside this file.
